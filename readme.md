@@ -91,8 +91,8 @@ services:
       - TZ=America/New_York
       - ZAP2IT_PREFS_LANG=es
       - ZAP2IT_PREFS_COUNTRY=US
-      - ZAP2IT_CRED_USERNAME=your_username
-      - ZAP2IT_CRED_PASSWORD=your_password
+      - ZAP2IT_CREDS_USERNAME=your_username
+      - ZAP2IT_CREDS_PASSWORD=your_password
       - ZAP2IT_LINEUP_LINEUPID=USA-DITV528-DEFAULT
       - ZAP2IT_LINEUP_HEADENDID=DITV528
   guide-scraper-ota:
@@ -104,8 +104,8 @@ services:
       - TZ=America/New_York
       - ZAP2IT_PREFS_LANG=es
       - ZAP2IT_PREFS_COUNTRY=US
-      - ZAP2IT_CRED_USERNAME=your_username
-      - ZAP2IT_CRED_PASSWORD=your_password
+      - ZAP2IT_CREDS_USERNAME=your_username
+      - ZAP2IT_CREDS_PASSWORD=your_password
       - ZAP2IT_LINEUP_LINEUPID=DFLT
       - ZAP2IT_LINEUP_HEADENDID=lineupId
     restart: always
