@@ -75,9 +75,9 @@ This allows Jellyfin to point at the url and automatically receive guide updates
 ## 02-JUN-2025
 ### Environment variable config
 All values in the zap2itconfig.ini can now be passed as environment variables via docker compose (or in the normal env). Variables take the form:
-`ZAP2IT_SECITON_KEY`
+`ZAP2IT_SECTION_KEY`
 
-Variables passed from the environment take precedence. Then variables from the zap2itconfig.ini. Then any hard coded defaults int he script.
+Variables passed from the environment take precedence. Then variables from the zap2itconfig.ini. Then any hard coded defaults in the script.
 
 EG:
 ```
@@ -89,7 +89,7 @@ services:
       - "9000:9000"
     environment:
       - TZ=America/New_York
-      - ZAP2IT_PREFS_LANG=es
+      - ZAP2IT_PREFS_LANG=en
       - ZAP2IT_PREFS_COUNTRY=US
       - ZAP2IT_CREDS_USERNAME=your_username
       - ZAP2IT_CREDS_PASSWORD=your_password
@@ -102,7 +102,7 @@ services:
       - "9001:9000"
     environment:
       - TZ=America/New_York
-      - ZAP2IT_PREFS_LANG=es
+      - ZAP2IT_PREFS_LANG=en
       - ZAP2IT_PREFS_COUNTRY=US
       - ZAP2IT_CREDS_USERNAME=your_username
       - ZAP2IT_CREDS_PASSWORD=your_password
